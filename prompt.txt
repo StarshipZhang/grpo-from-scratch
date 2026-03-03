@@ -1,0 +1,8 @@
+请在当前目录使用 PyTorch 从零开始实现一个完整的 GRPO (Group Relative Policy Optimization) 算法。
+要求：
+1. 包含 GRPO 的核心逻辑：如何在一个 Group 内部计算相对优势 (Relative Advantage) 并进行策略优化。
+2. 不需要完整的 LLM 训练代码，但需要提供一个带有虚拟网络 (Dummy Actor/Critic 或仅 Actor) 的完整强化学习训练 Loop 示例，以便验证算法逻辑可以跑通。
+3. 代码结构清晰，包含详细的中文注释解释每一步的数学原理和维度变化。
+4. 提供 test.py 证明算法跑通并且 Loss 能正常下降。
+5. 提供一个 README.md 解释什么是 GRPO。
+6. 完成后，请在当前目录 `git init`，并使用 `gh repo create grpo-from-scratch --public --source=. --remote=origin --push` 将代码推送到 GitHub 公开仓库。
